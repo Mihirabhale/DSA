@@ -29,6 +29,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Mihirabhale/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/Mihirabhale/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Mihirabhale/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/Mihirabhale/DSA/tree/master/0061-rotate-list) |
@@ -162,6 +163,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Mihirabhale/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/Mihirabhale/DSA/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Mihirabhale/DSA/tree/master/0072-edit-distance) |
 | [0316-remove-duplicate-letters](https://github.com/Mihirabhale/DSA/tree/master/0316-remove-duplicate-letters) |
@@ -183,6 +185,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Mihirabhale/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/Mihirabhale/DSA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Mihirabhale/DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Mihirabhale/DSA/tree/master/0070-climbing-stairs) |
@@ -273,4 +276,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Mihirabhale/DSA/tree/master/1143-longest-common-subsequence) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Mihirabhale/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
